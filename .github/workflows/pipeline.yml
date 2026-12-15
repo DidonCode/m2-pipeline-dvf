@@ -39,6 +39,6 @@ jobs:
       #          MÊME si l'étape précédente a échoué (indice : actions/upload-artifact@v6 et if: always())
       - name: Conserver les artefacts
         if: always()
-          uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v6
         with:
           name: artefacts-pipeline
