@@ -42,3 +42,6 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: artefacts-pipeline
+          path: |
+            pipeline_maj.yaml
+            resultat_pipeline.json
